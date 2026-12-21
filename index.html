@@ -35,4 +35,200 @@ nav a{color:#FF9A3D;margin:0 8px;text-decoration:none;font-weight:bold;font-size
 footer{background:#000;color:#aaa;padding:15px;font-size:13px}
 .hidden{display:none}
 .back{color:#FF9A3D;cursor:pointer;font-weight:bold}
-input,select,textarea{width:100%;
+input,select,textarea{width:100%;padding:12px;margin:6px 0;border-radius:8px;border:none;font-size:16px}
+</style>
+</head>
+<body>
+
+<header>
+<img src="logo.jpg" alt="RASWANG">
+<a href="tel:+27765664211">📞 076 566 4211</a>
+</header>
+
+<nav>
+<a href="#" onclick="show('home')">HOME</a>
+<a href="#" onclick="show('services')">SERVICES</a>
+<a href="#" onclick="show('booking')">BOOKING</a>
+<a href="#" onclick="show('contact')">CONTACT</a>
+</nav>
+
+<!-- HOME -->
+<div id="home">
+<div class="hero">
+<img src="hero.jpg" alt="Car">
+<div class="hero-text">
+<p style="color:#FF9A3D;font-weight:bold">RASWANG - Your Car, Our Care.</p>
+<h1>Your Car,<br>Fixed Right.<br><span>First Time.</span></h1>
+<p>Expert car care in Mulodi, Tshilamba.</p>
+<a class="btn" href="#" onclick="show('booking')">BOOK A REPAIR →</a>
+<a class="btn btn2" href="#" onclick="show('services')">VIEW SERVICES</a>
+</div>
+</div>
+
+<div class="section">
+<h2>Our Services</h2>
+
+<div class="card">
+<span class="tag">BRAKES</span>
+<h3>Brake Service</h3>
+<p>Pads, discs, fluid, squeaking & grinding fixed.</p>
+<a href="#" onclick="show('brake')">Learn More →</a>
+</div>
+
+<div class="card">
+<span class="tag">ENGINE</span>
+<h3>Engine Diagnostics</h3>
+<p>Find why engine light is on, before we fix.</p>
+<a href="#" onclick="show('engine')">Learn More →</a>
+</div>
+
+<div class="card">
+<span class="tag">SERVICE</span>
+<h3>Car Service</h3>
+<p>Full Service + Oil Change. Oil, filters, checks.</p>
+<a href="#" onclick="show('carservice')">Learn More →</a>
+</div>
+
+<div class="card">
+<span class="tag">CARE</span>
+<h3>Car Care & Detailing</h3>
+<p>Full wash inside + outside. Look new again.</p>
+<a href="#" onclick="show('carcare')">Learn More →</a>
+</div>
+</div>
+
+<div class="section" style="text-align:center">
+<h2>Why Choose Raswang?</h2>
+<p>✔ Trusted in Tshilamba<br>✔ Fair Prices<br>✔ Fast Turnaround<br>✔ Quality Parts</p>
+<a class="btn" href="#" onclick="show('booking')">BOOK NOW</a>
+</div>
+
+<div class="contact">
+<h2 style="color:#fff">📍 Find Us - Press Location</h2>
+<p><a href="https://www.google.com/maps/search/?api=1&query=Mulodi+Tshilamba+0956+Limpopo">📍 Mulodi, Tshilamba 0956, Limpopo - TAP TO OPEN MAP →</a></p>
+<p><a href="tel:+27765664211">📞 076 566 4211 - TAP TO CALL</a></p>
+<p><a href="https://wa.me/27765664211">💬 WhatsApp Us - TAP TO CHAT</a></p>
+</div>
+</div>
+
+<!-- SERVICES FULL LIST -->
+<div id="services" class="hidden">
+<div class="section">
+<p class="back" onclick="show('home')">← Back to Home</p>
+<h2>Our Services</h2>
+<ul class="list">
+<li>Air & cabin filter replacement</li>
+<li>Air conditioning</li>
+<li>Battery</li>
+<li>Brakes</li>
+<li>Electrical</li>
+<li>Oil change</li>
+<li>Steering & suspension repair</li>
+<li>Transmission</li>
+<li>Auto engine diagnostic</li>
+<li>Engine repair</li>
+<li>Auto brake repair</li>
+<li>Auto brake replacement</li>
+<li>Auto engine tuning</li>
+<li>Auto maintenance</li>
+</ul>
+<a class="btn" href="#" onclick="show('booking')">BOOK A REPAIR →</a>
+</div>
+</div>
+
+<!-- BRAKE PAGE -->
+<div id="brake" class="hidden">
+<div class="section">
+<p class="back" onclick="show('home')">← Back</p>
+<h2>BRAKE SERVICE</h2>
+<div class="card"><h3>What we do:</h3><p>- Check brake pads<br>- Check brake discs<br>- Check brake fluid<br>- Fix squeaking / grinding noise<br>- Replace pads if needed</p></div>
+<div class="card"><h3>Signs your brakes need fixing:</h3><p>- Car makes a squeak when you brake<br>- Car takes long to stop<br>- Brake pedal feels soft</p></div>
+<p><b>How long:</b> 1 - 2 hours<br><b>Price:</b> From R___</p>
+<a class="btn" href="#" onclick="show('booking')">Book This Service</a>
+<a class="btn btn2" href="tel:+27765664211">Call 076 566 4211</a>
+</div>
+</div>
+
+<!-- ENGINE PAGE -->
+<div id="engine" class="hidden">
+<div class="section">
+<p class="back" onclick="show('home')">← Back</p>
+<h2>ENGINE DIAGNOSTICS</h2>
+<div class="card"><h3>What we do:</h3><p>- Plug in machine to check engine<br>- Find why engine light is on<br>- Check misfire, starting problem, smoke, loss of power<br>- Tell you what is wrong before we fix</p></div>
+<div class="card"><h3>Signs you need this:</h3><p>- Engine light is on<br>- Car is shaking / misfiring<br>- Car is hard to start<br>- Car has no power / uses too much petrol</p></div>
+<p><b>How long:</b> 30 - 45 minutes<br><b>Price:</b> From R___</p>
+<a class="btn" href="#" onclick="show('booking')">Book This Service</a>
+<a class="btn btn2" href="tel:+27765664211">Call 076 566 4211</a>
+</div>
+</div>
+
+<!-- CAR SERVICE PAGE -->
+<div id="carservice" class="hidden">
+<div class="section">
+<p class="back" onclick="show('home')">← Back</p>
+<h2>CAR SERVICE</h2>
+<div class="card"><h3>What we do:</h3><p>- Full Service + Oil Change<br>- Change oil + oil filter<br>- Change air filter<br>- Check brakes, battery, lights, tyres<br>- Top up fluids</p></div>
+<div class="card"><h3>Signs you need this:</h3><p>- Service sticker is overdue<br>- Car is due for service<br>- Oil is black / low<br>- Car is using more petrol</p></div>
+<p><b>How long:</b> 2 - 3 hours<br><b>Price:</b> From R___</p>
+<a class="btn" href="#" onclick="show('booking')">Book This Service</a>
+<a class="btn btn2" href="tel:+27765664211">Call 076 566 4211</a>
+</div>
+</div>
+
+<!-- CAR CARE PAGE -->
+<div id="carcare" class="hidden">
+<div class="section">
+<p class="back" onclick="show('home')">← Back</p>
+<h2>CAR CARE & DETAILING</h2>
+<div class="card"><h3>What we do:</h3><p>- Full wash inside + outside<br>- Vacuum seats + carpets<br>- Clean dashboard + windows<br>- Polish body / headlights<br>- Engine bay clean</p></div>
+<div class="card"><h3>When you need this:</h3><p>- Car is dirty inside<br>- Seats have stains / dust<br>- You want car to look new again<br>- Before selling your car</p></div>
+<p><b>How long:</b> 1 - 3 hours<br><b>Price:</b> From R___</p>
+<a class="btn" href="#" onclick="show('booking')">Book This Service</a>
+<a class="btn btn2" href="tel:+27765664211">Call 076 566 4211</a>
+</div>
+</div>
+
+<!-- BOOKING -->
+<div id="booking" class="hidden">
+<div class="section">
+<p class="back" onclick="show('home')">← Back</p>
+<h2>Book A Repair</h2>
+<p>Fill this, then press WhatsApp - it will send to Raswang.</p>
+<input id="name" placeholder="Your Name">
+<input id="car" placeholder="Your Car - e.g. Polo 1.4">
+<select id="service"><option>Brake Service</option><option>Engine Diagnostics</option><option>Car Service</option><option>Car Care & Detailing</option><option>Other</option></select>
+<textarea id="msg" placeholder="What is wrong with your car?"></textarea>
+<a class="btn btn3" href="#" onclick="book()">💬 SEND ON WHATSAPP →</a>
+</div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="hidden">
+<div class="section" style="text-align:center">
+<p class="back" onclick="show('home')">← Back</p>
+<h2>Contact Raswang</h2>
+<p><a href="https://www.google.com/maps/search/?api=1&query=Mulodi+Tshilamba+0956+Limpopo" style="color:#FF9A3D;font-weight:bold">📍 Mulodi, Tshilamba 0956, Limpopo<br>TAP TO OPEN MAP →</a></p>
+<p><a href="tel:+27765664211" style="color:#fff">📞 076 566 4211</a></p>
+<p><a href="https://wa.me/27765664211" style="color:#25D366">💬 WhatsApp: 076 566 4211</a></p>
+</div>
+</div>
+
+<footer>RASWANG © 2026 - Your Car, Our Care.<br>Mulodi, Tshilamba 0956, Limpopo</footer>
+
+<script>
+function show(id){
+['home','services','brake','engine','carservice','carcare','booking','contact'].forEach(x=>document.getElementById(x).classList.add('hidden'));
+document.getElementById(id).classList.remove('hidden');
+window.scrollTo(0,0);
+}
+function book(){
+let n=document.getElementById('name').value;
+let c=document.getElementById('car').value;
+let s=document.getElementById('service').value;
+let m=document.getElementById('msg').value;
+let text="Hello RASWANG! I want to book:%0AName: "+n+"%0ACar: "+c+"%0AService: "+s+"%0AProblem: "+m;
+window.open("https://wa.me/27765664211?text="+text);
+}
+</script>
+</body>
+</html>
