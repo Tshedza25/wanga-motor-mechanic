@@ -14,20 +14,23 @@ nav a{color:#fff;text-decoration:none;font-size:15px}
 nav a.active{border-bottom:2px solid #ff6a00;padding-bottom:3px}
 .phone{color:#fff;font-weight:bold}
 .book{background:#ff6a00;color:#fff;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:bold}
-.hero{background:#000;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:28px 4%;gap:14px}
+/* BRIGHT GARAGE BACKGROUND - NOT DULL */
+.hero{
+background:linear-gradient(90deg, rgba(0,0,0,.88) 0%, rgba(0,0,0,.55) 45%, rgba(0,0,0,.15) 100%), url('https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=1400&q=80');
+background-size:cover;background-position:center;
+color:#fff;display:flex;align-items:center;justify-content:space-between;padding:28px 4%;gap:14px;min-height:340px}
 .hero-left{flex:1.15}
 .hero-left .top{letter-spacing:2px;font-size:11px}
 .hero-left .top i{color:#ff6a00;font-style:normal}
-.hero h1{font-size:44px;line-height:.95;margin:12px 0 6px}
+.hero h1{font-size:44px;line-height:.95;margin:12px 0 6px;text-shadow:0 2px 10px rgba(0,0,0,.6)}
 .hero h1 span{color:#ff6a00}
-.hero p.sub{font-size:16px;color:#eee}
+.hero p.sub{font-size:16px;color:#fff}
 .hero-info{display:flex;gap:14px;margin:16px 0;align-items:center;flex-wrap:wrap}
 .icon{width:36px;height:36px;background:#ff6a00;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0}
-.hero-info small{color:#ccc;display:block;font-size:11px}
+.hero-info small{color:#eee;display:block;font-size:11px}
 .hero-info b{font-size:13px}
 .btn{display:inline-block;background:#ff6a00;color:#fff;padding:11px 18px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:14px}
-/* CAR NEXT TO WORDS - ZOOMED + CROPPED SO NO SCREENSHOT BARS SHOW */
-.hero-right{flex:1;height:280px;border-radius:12px;overflow:hidden;position:relative;background:#222}
+.hero-right{flex:1;height:280px;border-radius:12px;overflow:hidden;position:relative;box-shadow:0 10px 30px rgba(0,0,0,.4)}
 .hero-right img{width:100%;height:360px;object-fit:cover;object-position:center 35%;margin-top:-35px;transform:scale(1.15)}
 .services{padding:35px 4%;text-align:center}
 .services .label{color:#ff6a00;letter-spacing:2px;font-weight:bold;font-size:14px}
