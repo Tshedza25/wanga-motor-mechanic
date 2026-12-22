@@ -7,11 +7,8 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 body{background:#fff;color:#111}
-header{background:#000;display:flex;align-items:center;justify-content:space-between;padding:12px 4%;position:sticky;top:0;z-index:10}
-.logo{display:flex;align-items:center;gap:10px}
-.logo img{height:52px;width:auto;background:#fff;border-radius:8px;padding:2px}
-.logo b{color:#fff;font-size:26px;letter-spacing:1px;font-style:italic}
-.logo small{display:block;color:#ccc;font-size:11px}
+header{background:#000;display:flex;align-items:center;justify-content:space-between;padding:8px 4%;position:sticky;top:0;z-index:10}
+.logo img{height:72px;width:auto;background:#fff;border-radius:10px;padding:3px}
 nav{display:flex;gap:22px;align-items:center}
 nav a{color:#fff;text-decoration:none;font-size:15px}
 nav a.active{border-bottom:2px solid #ff6a00;padding-bottom:3px}
@@ -30,26 +27,26 @@ nav a.active{border-bottom:2px solid #ff6a00;padding-bottom:3px}
 .btn{display:inline-block;background:#ff6a00;color:#fff;padding:13px 22px;border-radius:10px;text-decoration:none;font-weight:bold}
 .hero-right{flex:1}
 .hero-right img{width:100%;border-radius:12px;object-fit:cover}
-.services{padding:45px 4%;text-align:center}
+.services{padding:35px 4%;text-align:center}
 .services .label{color:#ff6a00;letter-spacing:2px;font-weight:bold;font-size:14px}
-.services h2{font-size:42px;margin:8px 0}
-.services>p{color:#555}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:28px;text-align:left}
-.card{border:1px solid #eee;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.06)}
-.card img{width:100%;height:170px;object-fit:cover}
-.card-body{padding:18px;text-align:center;position:relative}
-.cicon{width:58px;height:58px;background:#ff6a00;border:3px solid #fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;color:#fff;margin:-45px auto 10px;position:relative}
-.card h3{font-size:18px}
-.card p{font-size:13.5px;color:#666;margin:8px 0 12px;line-height:1.5}
-.card a{color:#ff6a00;text-decoration:none;font-weight:bold;font-size:13px}
+.services h2{font-size:38px;margin:8px 0}
+.services>p{color:#555;font-size:14px}
+/* SMALL HORIZONTAL SERVICES */
+.grid{display:flex;gap:12px;margin-top:20px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}
+.card{min-width:150px;max-width:150px;border:1px solid #eee;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.06);scroll-snap-align:start}
+.card img{width:100%;height:85px;object-fit:cover}
+.card-body{padding:10px 8px 12px;text-align:center;position:relative}
+.cicon{width:36px;height:36px;background:#ff6a00;border:2px solid #fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;color:#fff;margin:-28px auto 6px;position:relative}
+.card h3{font-size:13px}
+.card p{font-size:11px;color:#666;margin:5px 0 7px;line-height:1.4}
+.card a{color:#ff6a00;text-decoration:none;font-weight:bold;font-size:11px}
 footer{background:#000;color:#fff;display:flex;justify-content:space-between;padding:18px 4%;font-size:13px}
-@media(max-width:850px){nav{display:none}.hero{flex-direction:column}.hero h1{font-size:42px}.grid{grid-template-columns:1fr 1fr}.hero-info{flex-direction:column;align-items:flex-start}footer{flex-direction:column;gap:8px}}
-@media(max-width:520px){.grid{grid-template-columns:1fr}}
+@media(max-width:850px){nav{display:none}.hero{flex-direction:column}.hero h1{font-size:42px}.hero-info{flex-direction:column;align-items:flex-start}footer{flex-direction:column;gap:8px}}
 </style>
 </head>
 <body>
 <header>
-<div class="logo"><img src="780cb738-3437-440b-962d-b8243ad6d18a.jpeg" alt="RASWANG"><div><b>RASWANG</b><small>— Your Car, Our Care. —</small></div></div>
+<div class="logo"><img src="780cb738-3437-440b-962d-b8243ad6d18a.jpeg" alt="RASWANG"></div>
 <nav><a href="#" class="active">Home</a><a href="#services">About</a><a href="#services">Services</a><a href="#services">Gallery</a><a href="#contact">Contact</a><span class="phone">📞 076 566 4211</span><a class="book" href="https://wa.me/27765664211">Book Now 📅</a></nav>
 </header>
 <section class="hero">
@@ -63,12 +60,12 @@ footer{background:#000;color:#fff;display:flex;justify-content:space-between;pad
 <div class="hero-right"><img src="de431aa7-148b-4278-acc1-296d3f6f50b2.jpeg" alt="Car in garage"></div>
 </section>
 <section class="services" id="services">
-<div class="label">— WHAT WE DO —</div><h2>Our Services</h2><p>Reliable repairs and maintenance to keep you safe on the road.</p>
+<div class="label">— WHAT WE DO —</div><h2>Our Services</h2><p>Reliable repairs and maintenance to keep you safe on the road. Swipe →</p>
 <div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600&q=80"><div class="card-body"><div class="cicon">◎</div><h3>Brake Service</h3><p>Brake pads, discs, fluid and safety checks done right.</p><a href="https://wa.me/27765664211">Learn More →</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=600&q=80"><div class="card-body"><div class="cicon">⚙</div><h3>Engine Diagnostics</h3><p>Accurate fault finding with advanced diagnostic equipment.</p><a href="https://wa.me/27765664211">Learn More →</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=600&q=80"><div class="card-body"><div class="cicon">🚗</div><h3>Car Service</h3><p>Full service, oil change and inspections for all makes.</p><a href="https://wa.me/27765664211">Learn More →</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=600&q=80"><div class="card-body"><div class="cicon">✦</div><h3>Car Care</h3><p>Washing, detailing and care to keep your car looking its best.</p><a href="https://wa.me/27765664211">Learn More →</a></div></div>
+<div class="card"><img src="IMG-20261220-WA0071.jpg"><div class="card-body"><div class="cicon">◎</div><h3>Brake Service</h3><p>Brake pads, discs & safety checks.</p><a href="https://wa.me/27765664211">Learn More →</a></div></div>
+<div class="card"><img src="IMG-20261220-WA0071.jpg"><div class="card-body"><div class="cicon">⚙</div><h3>Engine Diagnostics</h3><p>Accurate fault finding.</p><a href="https://wa.me/27765664211">Learn More →</a></div></div>
+<div class="card"><img src="IMG-20261220-WA0071.jpg"><div class="card-body"><div class="cicon">🚗</div><h3>Car Service</h3><p>Full service & oil change.</p><a href="https://wa.me/27765664211">Learn More →</a></div></div>
+<div class="card"><img src="IMG-20261220-WA0071.jpg"><div class="card-body"><div class="cicon">✦</div><h3>Car Care</h3><p>Washing & detailing.</p><a href="https://wa.me/27765664211">Learn More →</a></div></div>
 </div>
 </section>
 <footer id="contact"><div>RASWANG — Your Car, Our Care.</div><div>Mulodi, Tshilamba 0956 | 076 566 4211</div></footer>
