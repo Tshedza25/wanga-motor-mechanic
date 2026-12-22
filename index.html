@@ -14,11 +14,7 @@ nav a{color:#fff;text-decoration:none;font-size:15px}
 nav a.active{border-bottom:2px solid #ff6a00;padding-bottom:3px}
 .phone{color:#fff;font-weight:bold}
 .book{background:#ff6a00;color:#fff;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:bold}
-/* BRIGHT GARAGE BACKGROUND - NOT DULL */
-.hero{
-background:linear-gradient(90deg, rgba(0,0,0,.88) 0%, rgba(0,0,0,.55) 45%, rgba(0,0,0,.15) 100%), url('https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=1400&q=80');
-background-size:cover;background-position:center;
-color:#fff;display:flex;align-items:center;justify-content:space-between;padding:28px 4%;gap:14px;min-height:340px}
+.hero{background:linear-gradient(90deg, rgba(0,0,0,.88) 0%, rgba(0,0,0,.55) 45%, rgba(0,0,0,.15) 100%), url('https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=1400&q=80');background-size:cover;background-position:center;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:28px 4%;gap:14px;min-height:340px}
 .hero-left{flex:1.15}
 .hero-left .top{letter-spacing:2px;font-size:11px}
 .hero-left .top i{color:#ff6a00;font-style:normal}
@@ -30,8 +26,8 @@ color:#fff;display:flex;align-items:center;justify-content:space-between;padding
 .hero-info small{color:#eee;display:block;font-size:11px}
 .hero-info b{font-size:13px}
 .btn{display:inline-block;background:#ff6a00;color:#fff;padding:11px 18px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:14px}
-.hero-right{flex:1;height:280px;border-radius:12px;overflow:hidden;position:relative;box-shadow:0 10px 30px rgba(0,0,0,.4)}
-.hero-right img{width:100%;height:360px;object-fit:cover;object-position:center 35%;margin-top:-35px;transform:scale(1.15)}
+.hero-right{flex:1;height:280px;border-radius:12px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.hero-right img{width:100%;height:100%;object-fit:cover}
 .services{padding:35px 4%;text-align:center}
 .services .label{color:#ff6a00;letter-spacing:2px;font-weight:bold;font-size:14px}
 .services h2{font-size:38px;margin:8px 0}
@@ -44,8 +40,19 @@ color:#fff;display:flex;align-items:center;justify-content:space-between;padding
 .card h3{font-size:13px}
 .card p{font-size:11px;color:#666;margin:5px 0 7px;line-height:1.4}
 .card a{color:#ff6a00;text-decoration:none;font-weight:bold;font-size:11px}
+.detail{padding:30px 4%;max-width:700px;margin:0 auto;display:none}
+.detail:target{display:block}
+.detail h2{font-size:30px;margin-bottom:12px}
+.detail h2 span{color:#ff6a00}
+.detail h3{margin:16px 0 6px;font-size:16px}
+.detail ul{margin-left:18px;line-height:1.8;font-size:14px;color:#333}
+.detail p{font-size:14px;color:#333;line-height:1.6}
+.detail .btns{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.btn2{background:#ff6a00;color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:bold}
+.btn3{background:#000;color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:bold}
+.back{display:inline-block;margin-top:14px;color:#ff6a00;text-decoration:none;font-weight:bold;font-size:13px}
 footer{background:#000;color:#fff;display:flex;justify-content:space-between;padding:18px 4%;font-size:13px}
-@media(max-width:850px){nav{display:none}.hero h1{font-size:32px}.hero-right{height:210px}.hero-right img{height:300px;margin-top:-30px}footer{flex-direction:column;gap:8px}}
+@media(max-width:850px){nav{display:none}.hero h1{font-size:32px}.hero-right{height:210px}footer{flex-direction:column;gap:8px}}
 </style>
 </head>
 <body>
@@ -61,17 +68,30 @@ footer{background:#000;color:#fff;display:flex;justify-content:space-between;pad
 <div class="hero-info"><div style="display:flex;gap:8px;align-items:center"><span class="icon">📞</span><div><b>076 566 4211</b><small>Call or WhatsApp</small></div></div><div style="display:flex;gap:8px;align-items:center"><span class="icon">📍</span><div><b>Mulodi, Tshilamba</b><small>Limpopo, South Africa</small></div></div></div>
 <a class="btn" href="#services">Our Services →</a>
 </div>
-<div class="hero-right"><img src="IMG-20261220-WA0071.jpg" alt="Car in garage"></div>
+<div class="hero-right"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=900&q=80" alt="Red car"></div>
 </section>
 <section class="services" id="services">
 <div class="label">— WHAT WE DO —</div><h2>Our Services</h2><p>Reliable repairs and maintenance to keep you safe on the road. Swipe →</p>
 <div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600&q=80"><div class="card-body"><div class="cicon">◎</div><h3>Brake Service</h3><p>Brake pads, discs & safety checks.</p><a href="https://wa.me/27765664211">Learn More →</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=600&q=80"><div class="card-body"><div class="cicon">⚙</div><h3>Engine Diagnostics</h3><p>Accurate fault finding.</p><a href="https://wa.me/27765664211">Learn More →</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=600&q=80"><div class="card-body"><div class="cicon">🚗</div><h3>Car Service</h3><p>Full service & oil change.</p><a href="https://wa.me/27765664211">Learn More →</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=600&q=80"><div class="card-body"><div class="cicon">✦</div><h3>Car Care</h3><p>Washing & detailing.</p><a href="https://wa.me/27765664211">Learn More →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600&q=80"><div class="card-body"><div class="cicon">◎</div><h3>Brake Service</h3><p>Brake pads, discs & safety checks.</p><a href="#brake">Learn More →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=600&q=80"><div class="card-body"><div class="cicon">⚙</div><h3>Engine Diagnostics</h3><p>Accurate fault finding.</p><a href="#engine">Learn More →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=600&q=80"><div class="card-body"><div class="cicon">🚗</div><h3>Car Service</h3><p>Full service & oil change.</p><a href="#carservice">Learn More →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=600&q=80"><div class="card-body"><div class="cicon">✦</div><h3>Car Care</h3><p>Washing & detailing.</p><a href="#carcare">Learn More →</a></div></div>
 </div>
 </section>
+
+<!-- BRAKE -->
+<div class="detail" id="brake"><h2>BRAKE <span>SERVICE</span></h2><h3>What we do:</h3><ul><li>Check brake pads</li><li>Check brake discs</li><li>Check brake fluid</li><li>Fix squeaking / grinding noise</li><li>Replace pads if needed</li></ul><h3>Signs your brakes need fixing:</h3><ul><li>Car makes a squeak when you brake</li><li>Car takes long to stop</li><li>Brake pedal feels soft</li></ul><p><b>How long:</b> 1 - 2 hours</p><div class="btns"><a class="btn2" href="https://wa.me/27765664211?text=Hi%20RASWANG%2C%20I%20want%20to%20book%20Brake%20Service">Book This Service</a><a class="btn3" href="tel:0765664211">Call 076 566 4211</a></div><a class="back" href="#services">← Back to Services</a></div>
+
+<!-- ENGINE -->
+<div class="detail" id="engine"><h2>ENGINE <span>DIAGNOSTICS</span></h2><h3>What we do:</h3><ul><li>Plug in machine to check engine</li><li>Find why engine light is on</li><li>Check misfire, starting problem, smoke, loss of power</li><li>Tell you what is wrong before we fix</li></ul><h3>Signs you need this:</h3><ul><li>Engine light is on</li><li>Car is shaking / misfiring</li><li>Car is hard to start</li><li>Car has no power / uses too much petrol</li></ul><p><b>How long:</b> 30 - 45 minutes</p><div class="btns"><a class="btn2" href="https://wa.me/27765664211?text=Hi%20RASWANG%2C%20I%20want%20to%20book%20Engine%20Diagnostics">Book This Service</a><a class="btn3" href="tel:0765664211">Call 076 566 4211</a></div><a class="back" href="#services">← Back to Services</a></div>
+
+<!-- CAR SERVICE -->
+<div class="detail" id="carservice"><h2>CAR <span>SERVICE</span></h2><h3>What we do:</h3><ul><li>Full Service + Oil Change</li><li>Change oil + oil filter</li><li>Change air filter</li><li>Check brakes, battery, lights, tyres</li><li>Top up fluids</li></ul><h3>Signs you need this:</h3><ul><li>Service sticker is overdue</li><li>Car is due for service</li><li>Oil is black / low</li><li>Car is using more petrol</li></ul><p><b>How long:</b> 2 - 3 hours</p><div class="btns"><a class="btn2" href="https://wa.me/27765664211?text=Hi%20RASWANG%2C%20I%20want%20to%20book%20Car%20Service">Book This Service</a><a class="btn3" href="tel:0765664211">Call 076 566 4211</a></div><a class="back" href="#services">← Back to Services</a></div>
+
+<!-- CAR CARE -->
+<div class="detail" id="carcare"><h2>CAR CARE &amp; <span>DETAILING</span></h2><h3>What we do:</h3><ul><li>Full wash inside + outside</li><li>Vacuum seats + carpets</li><li>Clean dashboard + windows</li><li>Polish body / headlights</li><li>Engine bay clean</li></ul><h3>When you need this:</h3><ul><li>Car is dirty inside</li><li>Seats have stains / dust</li><li>You want car to look new again</li><li>Before selling your car</li></ul><p><b>How long:</b> 1 - 3 hours</p><div class="btns"><a class="btn2" href="https://wa.me/27765664211?text=Hi%20RASWANG%2C%20I%20want%20to%20book%20Car%20Care">Book This Service</a><a class="btn3" href="tel:0765664211">Call 076 566 4211</a></div><a class="back" href="#services">← Back to Services</a></div>
+
 <footer id="contact"><div>RASWANG — Your Car, Our Care.</div><div>Mulodi, Tshilamba 0956 | 076 566 4211</div></footer>
 </body>
 </html>
