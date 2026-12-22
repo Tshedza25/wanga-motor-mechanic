@@ -12,8 +12,6 @@ header{background:#000;display:flex;align-items:center;justify-content:space-bet
 nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
 nav a{color:#fff;text-decoration:none;font-size:15px}
 nav a.active{border-bottom:2px solid #ff6a00;padding-bottom:3px}
-.phone{color:#fff;font-weight:bold;white-space:nowrap}
-.book{background:#ff6a00;color:#fff;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:bold;white-space:nowrap}
 .about{padding:40px 4% 20px;text-align:center}
 .about h2{font-size:22px;letter-spacing:4px}
 .about .line{width:60px;height:4px;background:#ff6a00;margin:12px auto 30px;border-radius:10px}
@@ -45,14 +43,22 @@ nav a.active{border-bottom:2px solid #ff6a00;padding-bottom:3px}
 .dev-contact span{color:#ff6a00}
 .dev-right{flex:1;display:flex;gap:10px;flex-wrap:wrap;align-content:flex-start;padding-top:10px}
 .pill{border:1px solid #eee;background:#fff;padding:9px 12px;border-radius:10px;font-size:13px;color:#333;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.gallery{max-width:1000px;margin:10px auto 30px;padding:0 4%;text-align:center}
+.gallery h2{font-size:26px;margin-bottom:6px}
+.gallery h2 span{color:#ff6a00}
+.gallery p{color:#777;font-size:14px;margin-bottom:16px}
+.ggrid{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.ggrid img{width:300px;height:200px;object-fit:cover;border-radius:14px}
 footer{background:#000;color:#fff;display:flex;justify-content:space-between;padding:16px 4%;font-size:13px;flex-wrap:wrap;gap:8px}
 footer a{color:#fff;text-decoration:none}
-@media(max-width:850px){header{flex-direction:column;align-items:flex-start}nav{gap:12px;font-size:13px}.wanga{flex-direction:column;text-align:center}.wanga-img img{width:260px;height:260px}.wanga-text h1{font-size:32px}.features{justify-content:center}.years{text-align:center}.dev{flex-direction:column}footer{flex-direction:column;text-align:center}}
+@media(max-width:850px){header{flex-direction:column;align-items:flex-start}nav{gap:12px;font-size:13px}.wanga{flex-direction:column;text-align:center}.wanga-img img{width:260px;height:260px}.wanga-text h1{font-size:32px}.features{justify-content:center}.years{text-align:center}.dev{flex-direction:column}.ggrid img{width:100%}footer{flex-direction:column;text-align:center}}
 </style>
 </head>
 <body>
 <header>
-<<nav><a href="index.html">Home</a><a href="about.html" class="active">About</a><a href="index.html#services">Gallery</a><a href="findus.html">Find Us</a></nav>
+<div class="logo"><img src="780cb738-3437-440b-962d-b8243ad6d18a.jpeg" alt="RASWANG"></div>
+<nav><a href="index.html">Home</a><a href="about.html" class="active">About</a><a href="index.html#services">Gallery</a><a href="findus.html">Find Us</a></nav>
+</header>
 <section class="about">
 <h2>ABOUT US</h2>
 <div class="line"></div>
@@ -72,6 +78,16 @@ footer a{color:#fff;text-decoration:none}
 </div>
 </section>
 <div class="years"><b>10<span>+</span></b><small>YEARS<br>EXPERIENCE</small></div>
+<div class="divider"></div>
+<section class="gallery">
+<h2>Our <span>Work</span></h2>
+<p>Same pictures as on Home — real work at RASWANG.</p>
+<div class="ggrid">
+<img src="IMG-20261220-WA0071.jpg" alt="Engine work">
+<img src="IMG_3367.png" alt="Wanga at work">
+<img src="780cb738-3437-440b-962d-b8243ad6d18a.jpeg" alt="RASWANG">
+</div>
+</section>
 <div class="divider"></div>
 <section class="dev">
 <div class="dev-left">
