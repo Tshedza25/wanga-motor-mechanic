@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Find Us - RASWANG</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#fafafa}
+header{background:#000;display:flex;align-items:center;justify-content:space-between;padding:8px 4%;position:sticky;top:0}
+.logo img{height:72px;background:#fff;border-radius:10px;padding:3px}
+nav{display:flex;gap:22px;align-items:center}
+nav a{color:#fff;text-decoration:none}
+nav a.active{border-bottom:2px solid #ff6a00}
+.book{background:#ff6a00;color:#fff;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:bold}
+.findus{padding:50px 4%;text-align:center}
+.findus h2{font-size:52px}
+.line{width:34px;height:4px;background:#ff6a00;margin:0 auto 14px;border-radius:4px}
+.fgrid{display:flex;gap:16px;justify-content:center;margin:28px auto;max-width:1000px;flex-wrap:wrap}
+.fcard{background:#fff;border:1px solid #eee;border-radius:16px;padding:28px 18px;flex:1;min-width:260px;max-width:320px}
+.ficon{width:62px;height:62px;background:#ffe8d6;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;margin:0 auto 14px}
+.fcard h3:after{content:"";display:block;width:30px;height:3px;background:#ff6a00;margin:8px auto}
+.walk{background:#f5f5f5;border-radius:10px;padding:10px;font-size:13px;margin-top:20px}
+.pill{display:inline-block;background:#ffd9b0;padding:8px 16px;border-radius:20px;font-weight:bold;margin-top:10px}
+.wa{background:#25D366;color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:13px}
+.callbtn{background:#000;color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:13px}
+.mapbox{display:flex;background:#fff;border:1px solid #eee;border-radius:16px;overflow:hidden;max-width:1000px;margin:30px auto 0;text-align:left}
+.mapleft{flex:1.2;min-height:300px;background:url('https://images.unsplash.com/photo-1524661135-423995f22d0b?w=900&q=80');background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center}
+.mapright{flex:1;padding:30px;display:flex;flex-direction:column;justify-content:center}
+.searchbox{display:flex;align-items:center;gap:8px;border:1px solid #ddd;border-radius:12px;padding:6px}
+.searchbox input{border:0;outline:0;flex:1}
+.searchbox button{background:#000;color:#fff;border:0;padding:10px 14px;border-radius:8px;font-weight:bold}
+footer{background:#000;color:#fff;display:flex;justify-content:space-between;padding:18px 4%;font-size:13px}
+@media(max-width:850px){nav{display:none}.findus h2{font-size:38px}.mapbox{flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="logo"><img src="780cb738-3437-440b-962d-b8243ad6d18a.jpeg"></div>
+<nav><a href="index.html">Home</a><a href="index.html#services">Services</a><a href="findus.html" class="active">Find Us</a><a class="book" href="index.html#booking">Book Now 📅</a></nav></header>
+<section class="findus"><div class="line"></div><h2>FIND US</h2><p>We're nearby and ready to care for your car.<br>Visit us, call us, or get directions.</p><div style="color:#ff6a00;font-size:20px">•</div>
+<div class="fgrid">
+<div class="fcard"><div class="ficon">📍</div><h3>WHERE</h3><b>Mulodi near BR Primary School</b><br><small style="color:#666">Mulodi Tshilamba 0956</small><div class="walk">📍 BR Primary School → 2 min walk</div></div>
+<div class="fcard"><div class="ficon">📞</div><h3>CALL / WHATSAPP</h3><b>076 566 4211</b><br><small style="color:#666">Call or message us anytime</small><br><br><a class="wa" href="https://wa.me/27765664211">💬 WhatsApp Us</a> <a class="callbtn" href="tel:0765664211">📞 Call Now</a></div>
+<div class="fcard"><div class="ficon">🕐</div><h3>OPENING HOURS</h3><b>Monday to Sunday</b><br><span class="pill">🕐 7am - 9pm</span><br><small style="color:#666">Open 7 days a week</small><br><b style="font-size:13px">● Open Now</b></div>
+</div>
+<div class="mapbox"><div class="mapleft"><div style="text-align:center"><div style="font-size:70px">📍</div><div style="background:#000;color:#fff;padding:8px 14px;border-radius:8px;font-weight:bold">RASWANG</div></div></div>
+<div class="mapright"><h3>Get Directions</h3><p style="color:#666">Find us easily on Google Maps.</p><div class="searchbox"><span>G</span><input value="Search Wanga Motor Mechanic" readonly><button onclick="window.open('https://www.google.com/maps/search/?api=1&query=Wanga+Motor+Mechanic+Mulodi+Tshilamba','_blank')">🔍 Search</button></div><a style="color:#ff6a00;font-weight:bold;margin-top:16px" href="https://www.google.com/maps/search/?api=1&query=Wanga+Motor+Mechanic+Mulodi+Tshilamba" target="_blank">Open in Google Maps →</a></div></div>
+</section>
+<footer><div>📍 Mulodi Tshilamba 0956 | 📞 076 566 4211</div><div>© 2025 RASWANG. All rights reserved.</div></footer>
+</body>
+</html>
