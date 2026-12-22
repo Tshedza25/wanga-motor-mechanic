@@ -1,234 +1,76 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RASWANG - Your Car, Our Care</title>
+<title>RASWANG - Your Car, Our Care.</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#000;color:#fff;text-align:center}
-header{background:#000;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10;border-bottom:2px solid #FF6A00}
-header img{height:55px}
-header a{background:#FF6A00;color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:14px}
-nav{background:#111;padding:10px}
-nav a{color:#FF9A3D;margin:0 8px;text-decoration:none;font-weight:bold;font-size:14px}
-.hero{position:relative}
-.hero img{width:100%;height:320px;object-fit:cover;display:block}
-.hero-text{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.9));padding:60px 15px 20px;text-align:left}
-.hero-text h1{font-size:32px;margin:0;line-height:1.1}
-.hero-text h1 span{color:#FF6A00}
-.hero-text p{color:#ddd;margin:8px 0 15px}
-.btn{display:inline-block;background:#FF6A00;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:bold;margin:5px}
-.btn2{background:#fff;color:#000}
-.btn3{background:#25D366}
-.section{padding:20px 15px;text-align:left}
-.section h2{color:#FF6A00;text-align:center}
-.card{background:#111;border:1px solid #333;border-radius:15px;padding:15px;margin:12px 0}
-.card h3{margin:5px 0;color:#fff}
-.card p{color:#ccc;font-size:14px}
-.card a{color:#FF9A3D;font-weight:bold;text-decoration:none}
-.tag{background:#FF6A00;color:#fff;padding:4px 10px;border-radius:20px;font-size:12px}
-.list{background:#111;border-radius:15px;padding:15px;margin:12px 0;text-align:left}
-.list li{padding:8px 0;border-bottom:1px solid #222;color:#ddd;list-style:none}
-.list li:before{content:"✔ ";color:#FF6A00}
-.contact{background:#FF6A00;padding:20px 15px;color:#fff}
-.contact a{color:#fff;font-weight:bold;text-decoration:none}
-footer{background:#000;color:#aaa;padding:15px;font-size:13px}
-.hidden{display:none}
-.back{color:#FF9A3D;cursor:pointer;font-weight:bold}
-input,select,textarea{width:100%;padding:12px;margin:6px 0;border-radius:8px;border:none;font-size:16px}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#fff;color:#111}
+header{background:#000;display:flex;align-items:center;justify-content:space-between;padding:12px 4%;position:sticky;top:0;z-index:10}
+.logo{display:flex;align-items:center;gap:10px}
+.logo img{height:52px;width:auto;background:#fff;border-radius:8px;padding:2px}
+.logo b{color:#fff;font-size:26px;letter-spacing:1px;font-style:italic}
+.logo small{display:block;color:#ccc;font-size:11px}
+nav{display:flex;gap:22px;align-items:center}
+nav a{color:#fff;text-decoration:none;font-size:15px}
+nav a.active{border-bottom:2px solid #ff6a00;padding-bottom:3px}
+.phone{color:#fff;font-weight:bold}
+.book{background:#ff6a00;color:#fff;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:bold}
+.hero{background:#000;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:50px 4%;gap:20px}
+.hero-left{flex:1}
+.hero-left .top{letter-spacing:3px;font-size:13px}
+.hero-left .top i{color:#ff6a00;font-style:normal}
+.hero h1{font-size:62px;line-height:.95;margin:18px 0 8px}
+.hero h1 span{color:#ff6a00}
+.hero p.sub{font-size:20px;color:#eee}
+.hero-info{display:flex;gap:25px;margin:22px 0;align-items:center}
+.icon{width:42px;height:42px;background:#ff6a00;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px}
+.hero-info small{color:#ccc;display:block;font-size:12px}
+.btn{display:inline-block;background:#ff6a00;color:#fff;padding:13px 22px;border-radius:10px;text-decoration:none;font-weight:bold}
+.hero-right{flex:1}
+.hero-right img{width:100%;border-radius:12px;object-fit:cover}
+.services{padding:45px 4%;text-align:center}
+.services .label{color:#ff6a00;letter-spacing:2px;font-weight:bold;font-size:14px}
+.services h2{font-size:42px;margin:8px 0}
+.services>p{color:#555}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:28px;text-align:left}
+.card{border:1px solid #eee;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.card img{width:100%;height:170px;object-fit:cover}
+.card-body{padding:18px;text-align:center;position:relative}
+.cicon{width:58px;height:58px;background:#ff6a00;border:3px solid #fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;color:#fff;margin:-45px auto 10px;position:relative}
+.card h3{font-size:18px}
+.card p{font-size:13.5px;color:#666;margin:8px 0 12px;line-height:1.5}
+.card a{color:#ff6a00;text-decoration:none;font-weight:bold;font-size:13px}
+footer{background:#000;color:#fff;display:flex;justify-content:space-between;padding:18px 4%;font-size:13px}
+@media(max-width:850px){nav{display:none}.hero{flex-direction:column}.hero h1{font-size:42px}.grid{grid-template-columns:1fr 1fr}.hero-info{flex-direction:column;align-items:flex-start}footer{flex-direction:column;gap:8px}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-
 <header>
-<img src="logo.jpg" alt="RASWANG">
-<a href="tel:+27765664211">📞 076 566 4211</a>
+<div class="logo"><img src="780cb738-3437-440b-962d-b8243ad6d18a.jpeg" alt="RASWANG"><div><b>RASWANG</b><small>— Your Car, Our Care. —</small></div></div>
+<nav><a href="#" class="active">Home</a><a href="#services">About</a><a href="#services">Services</a><a href="#services">Gallery</a><a href="#contact">Contact</a><span class="phone">📞 076 566 4211</span><a class="book" href="https://wa.me/27765664211">Book Now 📅</a></nav>
 </header>
-
-<nav>
-<a href="#" onclick="show('home')">HOME</a>
-<a href="#" onclick="show('services')">SERVICES</a>
-<a href="#" onclick="show('booking')">BOOKING</a>
-<a href="#" onclick="show('contact')">CONTACT</a>
-</nav>
-
-<!-- HOME -->
-<div id="home">
-<div class="hero">
-<img src="hero.jpg" alt="Car">
-<div class="hero-text">
-<p style="color:#FF9A3D;font-weight:bold">RASWANG - Your Car, Our Care.</p>
+<section class="hero">
+<div class="hero-left">
+<div class="top"><i>—</i> LOCAL MECHANIC GARAGE — MULODI</div>
 <h1>Your Car,<br>Fixed Right.<br><span>First Time.</span></h1>
-<p>Expert car care in Mulodi, Tshilamba.</p>
-<a class="btn" href="#" onclick="show('booking')">BOOK A REPAIR →</a>
-<a class="btn btn2" href="#" onclick="show('services')">VIEW SERVICES</a>
+<p class="sub">Your Car, Our Care.</p>
+<div class="hero-info"><div><span class="icon">📞</span><div><b>076 566 4211</b><small>Call or WhatsApp</small></div></div><div><span class="icon">📍</span><div><b>Mulodi, Tshilamba 0956</b><small>Limpopo, South Africa</small></div></div></div>
+<a class="btn" href="#services">Our Services →</a>
 </div>
+<div class="hero-right"><img src="de431aa7-148b-4278-acc1-296d3f6f50b2.jpeg" alt="Car in garage"></div>
+</section>
+<section class="services" id="services">
+<div class="label">— WHAT WE DO —</div><h2>Our Services</h2><p>Reliable repairs and maintenance to keep you safe on the road.</p>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600&q=80"><div class="card-body"><div class="cicon">◎</div><h3>Brake Service</h3><p>Brake pads, discs, fluid and safety checks done right.</p><a href="https://wa.me/27765664211">Learn More →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=600&q=80"><div class="card-body"><div class="cicon">⚙</div><h3>Engine Diagnostics</h3><p>Accurate fault finding with advanced diagnostic equipment.</p><a href="https://wa.me/27765664211">Learn More →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=600&q=80"><div class="card-body"><div class="cicon">🚗</div><h3>Car Service</h3><p>Full service, oil change and inspections for all makes.</p><a href="https://wa.me/27765664211">Learn More →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=600&q=80"><div class="card-body"><div class="cicon">✦</div><h3>Car Care</h3><p>Washing, detailing and care to keep your car looking its best.</p><a href="https://wa.me/27765664211">Learn More →</a></div></div>
 </div>
-
-<div class="section">
-<h2>Our Services</h2>
-
-<div class="card">
-<span class="tag">BRAKES</span>
-<h3>Brake Service</h3>
-<p>Pads, discs, fluid, squeaking & grinding fixed.</p>
-<a href="#" onclick="show('brake')">Learn More →</a>
-</div>
-
-<div class="card">
-<span class="tag">ENGINE</span>
-<h3>Engine Diagnostics</h3>
-<p>Find why engine light is on, before we fix.</p>
-<a href="#" onclick="show('engine')">Learn More →</a>
-</div>
-
-<div class="card">
-<span class="tag">SERVICE</span>
-<h3>Car Service</h3>
-<p>Full Service + Oil Change. Oil, filters, checks.</p>
-<a href="#" onclick="show('carservice')">Learn More →</a>
-</div>
-
-<div class="card">
-<span class="tag">CARE</span>
-<h3>Car Care & Detailing</h3>
-<p>Full wash inside + outside. Look new again.</p>
-<a href="#" onclick="show('carcare')">Learn More →</a>
-</div>
-</div>
-
-<div class="section" style="text-align:center">
-<h2>Why Choose Raswang?</h2>
-<p>✔ Trusted in Tshilamba<br>✔ Fair Prices<br>✔ Fast Turnaround<br>✔ Quality Parts</p>
-<a class="btn" href="#" onclick="show('booking')">BOOK NOW</a>
-</div>
-
-<div class="contact">
-<h2 style="color:#fff">📍 Find Us - Press Location</h2>
-<p><a href="https://www.google.com/maps/search/?api=1&query=Mulodi+Tshilamba+0956+Limpopo">📍 Mulodi, Tshilamba 0956, Limpopo - TAP TO OPEN MAP →</a></p>
-<p><a href="tel:+27765664211">📞 076 566 4211 - TAP TO CALL</a></p>
-<p><a href="https://wa.me/27765664211">💬 WhatsApp Us - TAP TO CHAT</a></p>
-</div>
-</div>
-
-<!-- SERVICES FULL LIST -->
-<div id="services" class="hidden">
-<div class="section">
-<p class="back" onclick="show('home')">← Back to Home</p>
-<h2>Our Services</h2>
-<ul class="list">
-<li>Air & cabin filter replacement</li>
-<li>Air conditioning</li>
-<li>Battery</li>
-<li>Brakes</li>
-<li>Electrical</li>
-<li>Oil change</li>
-<li>Steering & suspension repair</li>
-<li>Transmission</li>
-<li>Auto engine diagnostic</li>
-<li>Engine repair</li>
-<li>Auto brake repair</li>
-<li>Auto brake replacement</li>
-<li>Auto engine tuning</li>
-<li>Auto maintenance</li>
-</ul>
-<a class="btn" href="#" onclick="show('booking')">BOOK A REPAIR →</a>
-</div>
-</div>
-
-<!-- BRAKE PAGE -->
-<div id="brake" class="hidden">
-<div class="section">
-<p class="back" onclick="show('home')">← Back</p>
-<h2>BRAKE SERVICE</h2>
-<div class="card"><h3>What we do:</h3><p>- Check brake pads<br>- Check brake discs<br>- Check brake fluid<br>- Fix squeaking / grinding noise<br>- Replace pads if needed</p></div>
-<div class="card"><h3>Signs your brakes need fixing:</h3><p>- Car makes a squeak when you brake<br>- Car takes long to stop<br>- Brake pedal feels soft</p></div>
-<p><b>How long:</b> 1 - 2 hours<br><b>Price:</b> From R___</p>
-<a class="btn" href="#" onclick="show('booking')">Book This Service</a>
-<a class="btn btn2" href="tel:+27765664211">Call 076 566 4211</a>
-</div>
-</div>
-
-<!-- ENGINE PAGE -->
-<div id="engine" class="hidden">
-<div class="section">
-<p class="back" onclick="show('home')">← Back</p>
-<h2>ENGINE DIAGNOSTICS</h2>
-<div class="card"><h3>What we do:</h3><p>- Plug in machine to check engine<br>- Find why engine light is on<br>- Check misfire, starting problem, smoke, loss of power<br>- Tell you what is wrong before we fix</p></div>
-<div class="card"><h3>Signs you need this:</h3><p>- Engine light is on<br>- Car is shaking / misfiring<br>- Car is hard to start<br>- Car has no power / uses too much petrol</p></div>
-<p><b>How long:</b> 30 - 45 minutes<br><b>Price:</b> From R___</p>
-<a class="btn" href="#" onclick="show('booking')">Book This Service</a>
-<a class="btn btn2" href="tel:+27765664211">Call 076 566 4211</a>
-</div>
-</div>
-
-<!-- CAR SERVICE PAGE -->
-<div id="carservice" class="hidden">
-<div class="section">
-<p class="back" onclick="show('home')">← Back</p>
-<h2>CAR SERVICE</h2>
-<div class="card"><h3>What we do:</h3><p>- Full Service + Oil Change<br>- Change oil + oil filter<br>- Change air filter<br>- Check brakes, battery, lights, tyres<br>- Top up fluids</p></div>
-<div class="card"><h3>Signs you need this:</h3><p>- Service sticker is overdue<br>- Car is due for service<br>- Oil is black / low<br>- Car is using more petrol</p></div>
-<p><b>How long:</b> 2 - 3 hours<br><b>Price:</b> From R___</p>
-<a class="btn" href="#" onclick="show('booking')">Book This Service</a>
-<a class="btn btn2" href="tel:+27765664211">Call 076 566 4211</a>
-</div>
-</div>
-
-<!-- CAR CARE PAGE -->
-<div id="carcare" class="hidden">
-<div class="section">
-<p class="back" onclick="show('home')">← Back</p>
-<h2>CAR CARE & DETAILING</h2>
-<div class="card"><h3>What we do:</h3><p>- Full wash inside + outside<br>- Vacuum seats + carpets<br>- Clean dashboard + windows<br>- Polish body / headlights<br>- Engine bay clean</p></div>
-<div class="card"><h3>When you need this:</h3><p>- Car is dirty inside<br>- Seats have stains / dust<br>- You want car to look new again<br>- Before selling your car</p></div>
-<p><b>How long:</b> 1 - 3 hours<br><b>Price:</b> From R___</p>
-<a class="btn" href="#" onclick="show('booking')">Book This Service</a>
-<a class="btn btn2" href="tel:+27765664211">Call 076 566 4211</a>
-</div>
-</div>
-
-<!-- BOOKING -->
-<div id="booking" class="hidden">
-<div class="section">
-<p class="back" onclick="show('home')">← Back</p>
-<h2>Book A Repair</h2>
-<p>Fill this, then press WhatsApp - it will send to Raswang.</p>
-<input id="name" placeholder="Your Name">
-<input id="car" placeholder="Your Car - e.g. Polo 1.4">
-<select id="service"><option>Brake Service</option><option>Engine Diagnostics</option><option>Car Service</option><option>Car Care & Detailing</option><option>Other</option></select>
-<textarea id="msg" placeholder="What is wrong with your car?"></textarea>
-<a class="btn btn3" href="#" onclick="book()">💬 SEND ON WHATSAPP →</a>
-</div>
-</div>
-
-<!-- CONTACT -->
-<div id="contact" class="hidden">
-<div class="section" style="text-align:center">
-<p class="back" onclick="show('home')">← Back</p>
-<h2>Contact Raswang</h2>
-<p><a href="https://www.google.com/maps/search/?api=1&query=Mulodi+Tshilamba+0956+Limpopo" style="color:#FF9A3D;font-weight:bold">📍 Mulodi, Tshilamba 0956, Limpopo<br>TAP TO OPEN MAP →</a></p>
-<p><a href="tel:+27765664211" style="color:#fff">📞 076 566 4211</a></p>
-<p><a href="https://wa.me/27765664211" style="color:#25D366">💬 WhatsApp: 076 566 4211</a></p>
-</div>
-</div>
-
-<footer>RASWANG © 2026 - Your Car, Our Care.<br>Mulodi, Tshilamba 0956, Limpopo</footer>
-
-<script>
-function show(id){
-['home','services','brake','engine','carservice','carcare','booking','contact'].forEach(x=>document.getElementById(x).classList.add('hidden'));
-document.getElementById(id).classList.remove('hidden');
-window.scrollTo(0,0);
-}
-function book(){
-let n=document.getElementById('name').value;
-let c=document.getElementById('car').value;
-let s=document.getElementById('service').value;
-let m=document.getElementById('msg').value;
-let text="Hello RASWANG! I want to book:%0AName: "+n+"%0ACar: "+c+"%0AService: "+s+"%0AProblem: "+m;
-window.open("https://wa.me/27765664211?text="+text);
-}
-</script>
+</section>
+<footer id="contact"><div>RASWANG — Your Car, Our Care.</div><div>Mulodi, Tshilamba 0956 | 076 566 4211</div></footer>
 </body>
 </html>
