@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery - RASWANG</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#fff;color:#111}
+header{background:#000;display:flex;align-items:center;justify-content:space-between;padding:8px 4%;position:sticky;top:0;z-index:10;gap:10px}
+.logo img{height:72px;width:auto;background:#fff;border-radius:10px;padding:3px}
+nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;font-size:15px}
+nav a.active{border-bottom:2px solid #ff6a00;padding-bottom:3px}
+.gallery{padding:45px 4% 40px;text-align:center;max-width:1100px;margin:0 auto}
+.gallery h2{font-size:34px;letter-spacing:8px}
+.gallery .line{width:60px;height:4px;background:#ff6a00;margin:12px auto 10px;border-radius:10px}
+.gallery p{color:#777;font-size:13px}
+.grid{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;margin-top:30px}
+.card{width:300px;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.08);text-align:left}
+.card img{width:100%;height:340px;object-fit:cover;display:block}
+.card-body{padding:16px 16px 20px}
+.num{width:24px;height:24px;background:#ff6a00;color:#fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:bold;margin-right:8px}
+.card h3{font-size:15px;display:inline;vertical-align:middle}
+.card p{color:#555;font-size:13px;line-height:1.6;margin:10px 0 0 32px}
+footer{background:#000;color:#fff;display:flex;justify-content:center;gap:14px;padding:16px 4%;font-size:13px;flex-wrap:wrap}
+@media(max-width:850px){header{flex-direction:column;align-items:flex-start}nav{gap:12px;font-size:13px}.card{width:100%}.card img{height:320px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo"><img src="780cb738-3437-440b-962d-b8243ad6d18a.jpeg" alt="RASWANG"></div>
+<nav><a href="index.html">Home</a><a href="about.html">About</a><a href="gallery.html" class="active">Gallery</a><a href="findus.html">Find Us</a></nav>
+</header>
+<section class="gallery">
+<h2>GALLERY</h2>
+<div class="line"></div>
+<p>Real work. Real care. See what we do at RASWANG.</p>
+<div class="grid">
+<div class="card"><img src="0b20c04f-ed13-43a8-b648-6f1e11d7d993.jpeg" alt="Engine Diagnostics"><div class="card-body"><span class="num">1</span><h3>Engine Diagnostics</h3><p>Wanga is using the diagnostic machine to find the problem fast. Here it shows a turbo problem, so we know exactly what to fix.</p></div></div>
+<div class="card"><img src="95baddb3-e63a-441c-90ed-f50fd9836a32.jpeg" alt="Engine Work"><div class="card-body"><span class="num">2</span><h3>Engine Work</h3><p>Inside the engine. We opened it, checked the pistons and bearings, and fixed it properly.</p></div></div>
+<div class="card"><img src="75c92ac5-fd2c-4366-98b8-26aef014748f.jpeg" alt="Engine Head Work"><div class="card-body"><span class="num">3</span><h3>Engine Head Work</h3><p>We removed the cylinder head to check and fix it properly, bolt by bolt.</p></div></div>
+<div class="card"><img src="f1f8877c-6dae-4af0-8bec-bf17c7a1015b.jpeg" alt="Big Engine Work"><div class="card-body"><span class="num">4</span><h3>Big Engine Work</h3><p>We also fix big engines, not only small cars. We check and fix it properly.</p></div></div>
+<div class="card"><img src="e1f0cdc4-d4ae-4bd8-8472-407526078495.jpeg" alt="Engine Check"><div class="card-body"><span class="num">5</span><h3>Engine Check</h3><p>Checking the engine, pipes and coolant to find the problem and fix it fast.</p></div></div>
+</div>
+</section>
+<footer><div>📍 Mulodi, Tshilamba 0956</div><div>|</div><div>📞 076 566 4211</div></footer>
+</body>
+</html>
